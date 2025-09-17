@@ -23,8 +23,6 @@ alias of:N*T*Cqcom,qcedev,context-bank qcedev_mod_dlkm
 alias of:N*T*Cqcom,qcedev,context-bankC* qcedev_mod_dlkm
 alias of:N*T*Cqcom,regulator-ocp-notifier qti_ocp_notifier
 alias of:N*T*Cqcom,regulator-ocp-notifierC* qti_ocp_notifier
-alias of:N*T*Cqcom,sn-nci nxp_nci
-alias of:N*T*Cqcom,sn-nciC* nxp_nci
 alias i2c:aw210xx_led leds_aw210xx
 alias i2c:dhall-ak09970 oplus_ak09970
 alias of:N*T*Cqcom,adsp-notify q6_notifier_dlkm
@@ -451,9 +449,6 @@ alias of:N*T*Cqcom,camera-flashC* camera
 alias of:N*T*Cqcom,cam-i2c-flash camera
 alias of:N*T*Cqcom,cam-i2c-flashC* camera
 alias platform:hdmi-audio-codec snd_soc_hdmi_codec
-alias acpi*:SMO2104:* stm_nfc_i2c
-alias of:N*T*Cst,st21nfc stm_nfc_i2c
-alias of:N*T*Cst,st21nfcC* stm_nfc_i2c
 alias of:N*T*Cqcom,spcom spcom
 alias of:N*T*Cqcom,spcomC* spcom
 alias usbfunc:ccid usb_f_ccid
@@ -524,8 +519,6 @@ alias of:N*T*Cqcom,lpass-cdc lpass_cdc_dlkm
 alias of:N*T*Cqcom,lpass-cdcC* lpass_cdc_dlkm
 alias of:N*T*Cqcom,lpass-cdc-clk-rsc-mngr lpass_cdc_dlkm
 alias of:N*T*Cqcom,lpass-cdc-clk-rsc-mngrC* lpass_cdc_dlkm
-alias of:N*T*Caks,joystick_mt aks_adc_joystick
-alias of:N*T*Caks,joystick_mtC* aks_adc_joystick
 alias of:N*T*Cqcom,pmic-pon-log pmic_pon_log
 alias of:N*T*Cqcom,pmic-pon-logC* pmic_pon_log
 alias of:N*T*Cqcom,msm-audio-ion audpkt_ion_dlkm
@@ -869,14 +862,6 @@ alias pci:v000017CBd00001103sv*sd*bc*sc*i* cnss2
 alias pci:v000017CBd00001107sv*sd*bc*sc*i* cnss2
 alias pci:v000017CBd0000110Asv*sd*bc*sc*i* cnss2
 alias pci:v000017CBd0000110Esv*sd*bc*sc*i* cnss2
-alias i2c:ads1015 aks_ads1015
-alias i2c:ads1115 aks_ads1015
-alias i2c:ads1015_0 aks_ads1015
-alias i2c:ads1015_1 aks_ads1015
-alias of:N*T*Caks,ti-ads1015-0 aks_ads1015
-alias of:N*T*Caks,ti-ads1015-0C* aks_ads1015
-alias of:N*T*Caks,ti-ads1015-1 aks_ads1015
-alias of:N*T*Caks,ti-ads1015-1C* aks_ads1015
 alias i2c:rtc6226 radio_i2c_rtc6226_qca
 alias of:N*T*Cqcom,crow-gpucc gpucc_crow
 alias of:N*T*Cqcom,crow-gpuccC* gpucc_crow
